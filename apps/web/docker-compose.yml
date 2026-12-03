@@ -1,6 +1,6 @@
 services:
   app-rs:
-    image: adernild/dernild.dev:latest
+    image: adernild/dernild.dev:v0.2.1
     container_name: dernild-dev-rs
     restart: unless-stopped
     env_file: .env
